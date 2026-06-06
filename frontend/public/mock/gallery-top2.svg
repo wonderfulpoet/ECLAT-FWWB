@@ -1,0 +1,14 @@
+<svg width="540" height="900" viewBox="0 0 540 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="540" height="900" rx="40" fill="#FFF4E4"/>
+  <rect x="40" y="40" width="460" height="820" rx="32" fill="#FFEEDC"/>
+  <circle cx="270" cy="214" r="80" fill="#FFD1A8"/>
+  <rect x="188" y="300" width="166" height="266" rx="44" fill="#F2692A"/>
+  <rect x="122" y="366" width="148" height="34" rx="17" transform="rotate(-14 122 366)" fill="#FFD1A8"/>
+  <rect x="246" y="566" width="48" height="208" rx="24" fill="#FFD1A8"/>
+  <rect x="316" y="548" width="48" height="226" rx="24" transform="rotate(5 316 548)" fill="#FFD1A8"/>
+  <circle cx="190" cy="406" r="42" fill="#E67A12"/>
+  <path d="M148 406H232" stroke="#7A3200" stroke-width="4"/>
+  <path d="M190 364V448" stroke="#7A3200" stroke-width="4"/>
+  <rect x="214" y="348" width="118" height="184" rx="24" stroke="#FFF9F2" stroke-width="10"/>
+  <text x="52" y="96" fill="#B55B0E" font-size="28" font-family="Arial" font-weight="700">TOP 2</text>
+</svg>

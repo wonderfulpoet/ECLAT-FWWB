@@ -1,0 +1,16 @@
+<svg width="540" height="900" viewBox="0 0 540 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="540" height="900" rx="40" fill="#FFF4E4"/>
+  <rect x="40" y="40" width="460" height="820" rx="32" fill="#FFE5C4"/>
+  <circle cx="270" cy="220" r="82" fill="#FFD1A8"/>
+  <rect x="184" y="308" width="172" height="258" rx="42" fill="#F04D2C"/>
+  <rect x="114" y="360" width="154" height="36" rx="18" transform="rotate(-20 114 360)" fill="#FFD1A8"/>
+  <rect x="248" y="570" width="48" height="210" rx="24" fill="#FFD1A8"/>
+  <rect x="318" y="548" width="48" height="230" rx="24" transform="rotate(10 318 548)" fill="#FFD1A8"/>
+  <circle cx="194" cy="420" r="44" fill="#F07A13"/>
+  <path d="M150 420H238" stroke="#7A3200" stroke-width="4"/>
+  <path d="M194 376V464" stroke="#7A3200" stroke-width="4"/>
+  <rect x="210" y="352" width="120" height="180" rx="24" stroke="#FFF9F2" stroke-width="10"/>
+  <path d="M261 390H279V484" stroke="#FFF9F2" stroke-width="18" stroke-linecap="round"/>
+  <path d="M246 410L270 390L294 410" stroke="#FFF9F2" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="52" y="96" fill="#B55B0E" font-size="28" font-family="Arial" font-weight="700">QUERY DEMO</text>
+</svg>
